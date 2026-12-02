@@ -1,0 +1,16 @@
+{
+  "Author": "Neeka Himari",
+  "Name": "Plotlight",
+  "InternalName": "HousingBoard",
+  "AssemblyVersion": "0.1.17.0",
+  "DalamudApiLevel": 15,
+  "ApplicableVersion": "any",
+  "Description": "Find your next home in Eorzea. Browse available plots, track your lottery entries, and see when results are due. With Lifestream integration for direct navigation",
+  "Punchline": "Find plots, track your lottery entries, and get there in one click with Lifestream.",
+  "Tags": [
+    "housing",
+    "lottery",
+    "plots"
+  ]
+}
+
