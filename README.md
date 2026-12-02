@@ -61,9 +61,9 @@ Die Plot-Liste ruft die öffentlichen Lese-Endpunkte von [PaissaDB](https://gith
 
 Voraussetzungen sind ein .NET-10-SDK und Dalamud-API-15-Assemblies. Bei einer anderen Installationsstruktur den DLL-Ordner mit `-DalamudLibPath` angeben.
 
-```powershell
-./build.ps1
-./New-RepositoryEntry.ps1 -GitHubRepository OWNER/REPO -Tag v0.1.17
+```text
+dotnet build HousingBoard.csproj -c Release -o build
+dotnet run --project tools/Plotlight.Release -- build Babyymoon/Plotlight v0.1.17
 ```
 
 Der Build erzeugt `build/latest.zip`. Lade dieses Paket beim passenden GitHub-Release als Asset hoch und lege die erzeugte `build/repo.json` im veröffentlichten Repository ab. Trage ihre öffentlich erreichbare Raw-URL in Dalamuds **Custom Plugin Repositories** ein. Aktualisiere vor einem neuen Release die Assembly-Version im Code und im Plugin-Manifest.
@@ -72,6 +72,5 @@ Der Build erzeugt `build/latest.zip`. Lade dieses Paket beim passenden GitHub-Re
 
 Das lokale Repo verwendet den Branch `main`. Für Dalamud muss der Plugin-Index öffentlich per HTTPS erreichbar sein. Veröffentliche den Quellcode mit `images/icon.png`, lege das zur Assembly-Version passende Git-Tag an und verwende denselben Tag für das GitHub-Release. Das Release-Asset heißt `latest.zip`. Veröffentliche danach die generierte `repo.json` im Root von `main`.
 
-Für die erste Version kann das vorgebaute Paket verwendet werden. Benenne dazu `Plotlight-0.1.17.zip` in `latest.zip` um und lege es zusammen mit `HousingBoard.json` in den lokalen Build-Ordner, bevor du `New-RepositoryEntry.ps1` ausführst. Verwende unter **Custom Plugin Repositories** den Raw-Link zu `repo.json`.
 
 </details>
